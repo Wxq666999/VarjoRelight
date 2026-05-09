@@ -1,0 +1,85 @@
+assets/
+external/
+*.pyc
+*.onnx
+.claudeignore
+
+# =========================
+# 1. CMake 自动生成文件与构建目录
+# =========================
+build/
+out/
+bin/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# =========================
+# 2. Visual Studio 缓存与配置
+# =========================
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.suo
+*.user
+*.db
+*.ipch
+*.aps
+
+# =========================
+# 3. 编译产生的中间件和二进制文件
+# =========================
+# C++ 编译中间产物
+*.obj
+*.o
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.tlog
+*.idb
+
+# 编译生成的可执行文件和动态链接库
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 忽略在 build/bin 下拷贝的第三方库 (如果 bin 目录没被上面的规则完全拦截)
+/bin/
+
+# =========================
+# 4. 着色器编译产物
+# =========================
+# HLSL 着色器编译后生成的中间对象文件
+*.cso
+
+# =========================
+# 5. 日志与 Profiling 数据
+# =========================
+# ONNX Runtime 生成的性能分析文件 (你刚才遇到的)
+*profile*.json
+
+# 常规日志
+*.log
+
+# =========================
+# 6. 大体积数据、模型与环境资源 (按需修改)
+# =========================
+# 你的 ONNX 模型文件通常非常大，不建议传上 Git
+*.onnx
+
+# 你的球谐光照(SH)环境参数文本或其他环境图 (如果非常大或者经常变动)
+# env_sh*.txt
+# *.hdr
+
+# 抓取的测试图像数据或视频流录制
+*.yuv
+*.jpg
+*.png
+*.mp4
