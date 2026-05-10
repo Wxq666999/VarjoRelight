@@ -1,10 +1,10 @@
 # VarjoRelight
 
-A Varjo VR relighting application that leverages CNN for real-time lighting reconstruction.
+A Varjo VR relighting application that leverages CNN for real-time relighting.
 
 ## Features
 
-- Real-time lighting analysis and reconstruction
+- Real-time relighting
 - Varjo VR headset integration
 - DirectX 11/12 rendering pipeline
 - ONNXRuntime machine learning inference
